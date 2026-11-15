@@ -7,5 +7,6 @@ Business resources for independent HubSpot consultants, admins and fractional op
 - https://consultants.samcbarth.com/tools/pricing-calculator/
 - https://consultants.samcbarth.com/office-hours/
 - https://consultants.samcbarth.com/network/
+- https://consultants.samcbarth.com/workshop/
 
 This site is published by Sam Barth. It is independent from HubSpot, Inc.
