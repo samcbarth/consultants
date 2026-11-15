@@ -1,0 +1,11 @@
+# HubSpot Independent
+
+Business resources for independent HubSpot consultants, admins and fractional operators.
+
+## Main pages
+- https://consultants.samcbarth.com/resources/
+- https://consultants.samcbarth.com/tools/pricing-calculator/
+- https://consultants.samcbarth.com/office-hours/
+- https://consultants.samcbarth.com/network/
+
+This site is published by Sam Barth. It is independent from HubSpot, Inc.

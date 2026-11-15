@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://consultants.samcbarth.com/sitemap.xml
